@@ -1,13 +1,11 @@
-### Socials
+# About
+I mostly make anime / manga related software.
 
-<p align="left"> <a href="https://discord.com/users/Smashinfries#3662" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /></a></a><a href="https://instagram.com/kuzulabz" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a></p>
+This account contains experimental / concept repos. My "stable" projects can be found at [@KuzuLabz](https://github.com/KuzuLabz).  
 
-### Badges
+<img data-importer="profile-views" src="https://count.getloli.com/@smashinfries?theme=booru-lewd&padding=6&offset=0&align=center&scale=1&pixelated=1&darkmode=0" />
 
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/smashinfries"><img src="https://github-readme-streak-stats.herokuapp.com/?user=smashinfries&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<b>Top Repositories</b>
-
-<div width="100%" align="center"><a href="https://github.com/smashinfries/goraku" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=smashinfries&repo=goraku&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/smashinfries/PyKatsuyou" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=smashinfries&repo=PyKatsuyou&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
+# Weeb Links
+| AniList | MangaBaka |
+| :--- | :---: |
+| [![AniList](https://anilist.co/img/icons/icon.svg)](https://anilist.co/user/smashinfries/) | [![MangaBaka](https://mangabaka.org/images/logo.png)](https://mangabaka.org/u/Smashinfries) |
