@@ -8,10 +8,10 @@ This account contains experimental / concept repos. My "stable" projects can be 
 # Weeb Stats
 <div>
   <a href="https://anilist.co/user/smashinfries/favorites">
-    <img src="https://api.anicards.alpha49.com/card.svg?userId=5360323&cardType=favoritesGrid&variation=characters&colorPreset=anilistDark&gridCols=3&gridRows=3" />
+    <img width=350 src="https://api.anicards.alpha49.com/card.svg?userId=5360323&cardType=favoritesGrid&variation=characters&colorPreset=anilistDark&gridCols=3&gridRows=3" />
   </a>
   <a href="https://anilist.co/user/smashinfries/favorites">
-    <img src="https://api.anicards.alpha49.com/card.svg?userId=5360323&cardType=favoritesGrid&variation=manga&colorPreset=anilistDark&gridCols=3&gridRows=3" />
+    <img width=350 src="https://api.anicards.alpha49.com/card.svg?userId=5360323&cardType=favoritesGrid&variation=manga&colorPreset=anilistDark&gridCols=3&gridRows=3" />
   </a>
 </div>
 
